@@ -25,7 +25,20 @@
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
 | price       | int       | not null              |
-| OrderId     | int       |                       |
+| OrderId     | int       | not null, foreign key |
+| cartId      | int       | not null, foreign key |
+
+* `cartId` references `Carts` table
+* `orderId` references `Saved_orders` table
+
+## Prouducts
+
+| Column name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | int       | not null, primary key |
+| price       | int       | not null              |
+| name        | text      | not null              |
+| OrderId     | int       | not null, foreign key |
 | cartId      | int       | not null, foreign key |
 
 * `cartId` references `Carts` table
