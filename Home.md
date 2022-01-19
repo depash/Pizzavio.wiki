@@ -1,4 +1,4 @@
-Welcome to the Capstone_project wiki!
+Welcome to the Pizzavio wiki!
 
 ## [MVPs](./MVPs)
 
