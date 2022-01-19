@@ -20,4 +20,4 @@ User Auth
 
 ***
 ##Bonus features
-*employee side to set progress
+* employee side to set progress
