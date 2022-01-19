@@ -8,6 +8,7 @@
 | username       | string(255)   | not null, unique      |
 | email          | string(255)   | not null, unique      |
 | hashedPassword | string.binary | not null              |
+| address        | string(255)   | not null              |
 
 ## Carts
 
