@@ -38,14 +38,16 @@
 
 ### Create a pizza
 * As a logged in user, I want to be able to create a new Pizza.
-    * I can choose all of the ingredients on the pizza and then press add to cart.
-        * I am then redirected to the menu page
-            * so that I can continue ordering.
+    * When I'm on the `/Pizza`
+        * I can choose all of the ingredients on the pizza and then press add to cart.
+            * I am then redirected to the menu page
+                * so that I can continue ordering.
 
 ### Update A Pizza
 * As a logged in User I can edit a pizza I've made.
-    * I can chose to edit the pizzas ingredients through the cart.
-        * So that I can make the pizza I want.
+    * When I'm on the `/Pizza/:PizzaId`
+        * I can chose to edit the pizzas ingredients through the cart.
+            * So that I can make the pizza I want.
 
 ### Delete a Pizza
 * As a logged in User I can delete a pizza.
@@ -89,18 +91,27 @@
 * As a logged in User, I want to be able to view The progress of my order
   * When I'm on the `/order/:orderId`
       * So that I know when the order is done
+
 ***
-# Reactions
-## Get Reactions:
-* As a logged in user, I want to be able to see the reactions on a message.
-  * When I'm on the `/channels/:serverId/:channelId` page:
-    * I can see all Reactions on a message
-## Post a Reaction
-* As a logged in User, I want to be able to Post a Reaction to a message
-  * When I am on the `/channels/:serverId/:channelId` page:
-      * I can click a messages `+` symbol to add a reaction to a specific message
-## Delete a Reaction
-* As a logged in User, I want to be able to Delete a Reaction to a message I've posted
-  * When I am on the `/channels/:serverId/:channelId` page:
-      * I can click on the reaction I've posted to Delete a reaction
+
+# Save orders
+## View saved orders
+* when I'm on the `/SavedOrders`
+    * As a logged in user, I want to be able to see all of the orders I've saved in the past.
+        * So that I can easily order it again.
+
+## Create a saved order
+* As a logged in User, I want to be able to Create a saved order
+      * I can click save order in the cart.
+          * So that I can order it again
+
+## Update a saved order
+* As a logged in User, I want to be able to Update a Saved order I've made
+    * I can click edit in the saved order page.
+        * so that I can make my saved order perfect
+
+## Deleting saved order
+* As a logged in user, I can delete saved order.
+    * When I click the delete button on a saved order.
+	* So that the saved orders are only ones I like. 
 ***
